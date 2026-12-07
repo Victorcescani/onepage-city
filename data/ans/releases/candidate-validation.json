@@ -1,6 +1,6 @@
 {
-  "candidate": "202609",
-  "baseCompetence": "202602",
+  "candidate": "202610",
+  "baseCompetence": "202609",
   "ufs": [
     "RS",
     "SC",
@@ -9,33 +9,28 @@
     "PB",
     "GO"
   ],
-  "status": "passed_with_warnings",
-  "generatedAt": "2026-11-12T00:53:07.105Z",
+  "status": "passed",
+  "generatedAt": "2026-12-07T23:52:32.243Z",
   "blockingIssues": [],
-  "warnings": [
-    "MG: Base aprovada MG/202602 não existe; comparação temporal não executada.",
-    "PR: Base aprovada PR/202602 não existe; comparação temporal não executada.",
-    "PB: Base aprovada PB/202602 não existe; comparação temporal não executada.",
-    "GO: Base aprovada GO/202602 não existe; comparação temporal não executada."
-  ],
+  "warnings": [],
   "results": [
     {
       "uf": "RS",
       "status": "passed",
       "candidate": {
         "cityCount": 499,
-        "operatorRows": 21673,
-        "total": 3828301,
-        "mh": 2667057,
-        "odonto": 1161244,
+        "operatorRows": 21696,
+        "total": 3829770,
+        "mh": 2663408,
+        "odonto": 1166362,
         "problems": []
       },
       "approved": {
         "cityCount": 499,
-        "operatorRows": 21603,
-        "total": 3781499,
-        "mh": 2663001,
-        "odonto": 1118498,
+        "operatorRows": 21673,
+        "total": 3828301,
+        "mh": 2667057,
+        "odonto": 1161244,
         "problems": []
       },
       "blockingIssues": [],
@@ -46,18 +41,18 @@
       "status": "passed",
       "candidate": {
         "cityCount": 296,
-        "operatorRows": 16146,
-        "total": 2783474,
-        "mh": 1749323,
-        "odonto": 1034151,
+        "operatorRows": 16194,
+        "total": 2757394,
+        "mh": 1749512,
+        "odonto": 1007882,
         "problems": []
       },
       "approved": {
         "cityCount": 296,
-        "operatorRows": 16007,
-        "total": 2728149,
-        "mh": 1733821,
-        "odonto": 994328,
+        "operatorRows": 16146,
+        "total": 2783474,
+        "mh": 1749323,
+        "odonto": 1034151,
         "problems": []
       },
       "blockingIssues": [],
@@ -65,8 +60,16 @@
     },
     {
       "uf": "MG",
-      "status": "passed_with_warnings",
+      "status": "passed",
       "candidate": {
+        "cityCount": 854,
+        "operatorRows": 45142,
+        "total": 9155091,
+        "mh": 5889617,
+        "odonto": 3265474,
+        "problems": []
+      },
+      "approved": {
         "cityCount": 854,
         "operatorRows": 45110,
         "total": 9191033,
@@ -74,16 +77,21 @@
         "odonto": 3295795,
         "problems": []
       },
-      "approved": null,
       "blockingIssues": [],
-      "warnings": [
-        "Base aprovada MG/202602 não existe; comparação temporal não executada."
-      ]
+      "warnings": []
     },
     {
       "uf": "PR",
-      "status": "passed_with_warnings",
+      "status": "passed",
       "candidate": {
+        "cityCount": 400,
+        "operatorRows": 21177,
+        "total": 5305836,
+        "mh": 3219164,
+        "odonto": 2086672,
+        "problems": []
+      },
+      "approved": {
         "cityCount": 400,
         "operatorRows": 21145,
         "total": 5331659,
@@ -91,16 +99,21 @@
         "odonto": 2116350,
         "problems": []
       },
-      "approved": null,
       "blockingIssues": [],
-      "warnings": [
-        "Base aprovada PR/202602 não existe; comparação temporal não executada."
-      ]
+      "warnings": []
     },
     {
       "uf": "PB",
-      "status": "passed_with_warnings",
+      "status": "passed",
       "candidate": {
+        "cityCount": 224,
+        "operatorRows": 6677,
+        "total": 1061018,
+        "mh": 467450,
+        "odonto": 593568,
+        "problems": []
+      },
+      "approved": {
         "cityCount": 224,
         "operatorRows": 6675,
         "total": 1057812,
@@ -108,16 +121,21 @@
         "odonto": 590434,
         "problems": []
       },
-      "approved": null,
       "blockingIssues": [],
-      "warnings": [
-        "Base aprovada PB/202602 não existe; comparação temporal não executada."
-      ]
+      "warnings": []
     },
     {
       "uf": "GO",
-      "status": "passed_with_warnings",
+      "status": "passed",
       "candidate": {
+        "cityCount": 248,
+        "operatorRows": 11946,
+        "total": 2966694,
+        "mh": 1946435,
+        "odonto": 1020259,
+        "problems": []
+      },
+      "approved": {
         "cityCount": 248,
         "operatorRows": 11942,
         "total": 2965643,
@@ -125,11 +143,8 @@
         "odonto": 1023484,
         "problems": []
       },
-      "approved": null,
       "blockingIssues": [],
-      "warnings": [
-        "Base aprovada GO/202602 não existe; comparação temporal não executada."
-      ]
+      "warnings": []
     }
   ]
 }
