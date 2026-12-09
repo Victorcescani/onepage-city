@@ -12,5 +12,12 @@
     "publishedAt": "2026-11-12T16:49:00.000Z",
     "previousCompetence": "202602",
     "source": "manual-promotion-after-release-gate"
+  },
+  {
+    "competence": "202610",
+    "status": "published",
+    "publishedAt": "2026-12-09T12:28:54.597Z",
+    "previousCompetence": "202609",
+    "source": "approval-workflow"
   }
 ]

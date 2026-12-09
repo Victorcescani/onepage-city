@@ -1,6 +1,6 @@
 {
-  "competence": "202609",
-  "baseCompetence": "202602",
+  "competence": "202610",
+  "baseCompetence": "202609",
   "ufs": [
     "RS",
     "SC",
@@ -10,9 +10,9 @@
     "GO"
   ],
   "status": "published",
-  "validationStatus": "passed_with_warnings",
-  "createdAt": "2026-11-12T00:53:07.105Z",
+  "validationStatus": "passed",
+  "createdAt": "2026-12-07T23:52:32.243Z",
   "reviewUrl": null,
-  "notes": "Competência aprovada e promovida para produção após release gate sem bloqueios.",
-  "publishedAt": "2026-11-12T16:49:00.000Z"
+  "notes": "Competência aprovada e promovida para produção.",
+  "publishedAt": "2026-12-09T12:28:54.597Z"
 }

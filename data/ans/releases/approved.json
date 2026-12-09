@@ -1,5 +1,5 @@
 {
-  "competence": "202609",
+  "competence": "202610",
   "status": "published",
   "ufs": [
     "RS",
@@ -9,8 +9,8 @@
     "PB",
     "GO"
   ],
-  "publishedAt": "2026-11-12T16:49:00.000Z",
-  "previousCompetence": "202602",
+  "publishedAt": "2026-12-09T12:28:54.597Z",
+  "previousCompetence": "202609",
   "source": "onepage-ans-candidate",
-  "notes": "Competência promovida após validação automática e correção do fluxo de publicação."
+  "notes": "Competência promovida após validação automática e aprovação explícita."
 }
