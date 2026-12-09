@@ -9,9 +9,10 @@
     "PB",
     "GO"
   ],
-  "status": "pending",
+  "status": "published",
   "validationStatus": "passed",
   "createdAt": "2026-12-07T23:52:32.243Z",
   "reviewUrl": null,
-  "notes": "Carga candidata aguardando homologação e aprovação explícita."
+  "notes": "Competência aprovada e promovida para produção.",
+  "publishedAt": "2026-12-09T12:28:54.597Z"
 }
